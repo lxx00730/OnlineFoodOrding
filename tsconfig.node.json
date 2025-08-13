@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    },
+    "strict": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "lib": ["ESNext"],
+    "skipLibCheck": true,
+    // 关键修改：启用 composite 模式（项目引用必需）
+    "composite": true,
+    // 关键修改：不禁用发出，而是只生成类型声明（避免冲突）
+    "emitDeclarationOnly": true,
+    "declaration": true,
+    "outDir": "./dist/types" // 类型声明输出目录（可自定义）
+  },
+  "include": ["vite.config.ts"]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "onlinefoodording",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "echarts": "^6.0.0",
+    "element-plus": "^2.10.4",
+    "jsqr": "^1.4.0",
+    "qrcode-generator": "^2.0.2",
+    "unplugin-vue-router": "^0.6.4",
+    "vue": "^3.5.18",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.5.1",
+    "@vuedx/typescript-plugin-vue": "^0.7.6",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.6",
+    "vue-tsc": "^2.2.12"
+  }
+}
